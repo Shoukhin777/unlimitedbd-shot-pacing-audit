@@ -1,0 +1,9 @@
+# UnlimitedBD Shot Pacing Audit
+
+> Estimate hard-cut candidates from grayscale frame differences and audit minimum and maximum shot durations for editorial review.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Hard-cut candidates from downsampled frames, not dissolve detection or narrative quality. Flashes and rapid motion may appear as cuts. Timing at 10 fps is approximate.
